@@ -1,0 +1,10 @@
+# Dependencies
+/node_modules
+
+# Sass artifacts
+css/*.map
+
+# Build artifacts (optional, depending on your setup)
+css/style.comp.css
+css/style.prefix.css
+css/style.concat.css
